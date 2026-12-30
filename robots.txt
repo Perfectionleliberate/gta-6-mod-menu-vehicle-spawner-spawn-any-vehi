@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://perfectionleliberate.github.io/gta-6-mod-menu-vehicle-spawner-spawn-any-vehi/sitemap.xml
